@@ -138,10 +138,3 @@ def wait_until_next_15_min(buffer_seconds=0):
 
 
 
-logging.info("🚀 Analyzer started...")
-
-ticker = "^NSEI"
-while True:
-    analyze_real_time(ticker)
-    wait_until_next_15_min()
-
